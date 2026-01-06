@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  text-align: center;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+}
+
+.hero {
+  background-image: url(images/LA.jpeg);
+  height: 390px;
+  padding-top: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-title {
+  background-color: #457b9d;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.hero-sub-title {
+  background-color: #1d3557;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.section {
+  height: 400px;
+  padding: 10px;
+  background-color: #a8dadc;
+}
+
+.section-title {
+  font-size: 26px;
+  color: #1d3557;
+}
+
+.three-columns {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin-top: 50px;
+}
+
+#round-image {
+  border-radius: 50%;
+}
+
+.column-title {
+  font-weight: bold;
+}
+
+.column-info {
+  color: #1d3557;
+}
+
+.guide {
+  height: 350px;
+  display: flex;
+  align-items: center;
+  padding: 50px 0;
+}
+
+.guide-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 250px;
+  width: 400px;
+  background-color: #1d3557;
+  border-radius: 10px;
+  margin: 0 auto;
+  padding: 20px;
+  border-bottom: 7px solid #457b9d;
+}
+
+.guide-info {
+  color: #457b9d;
+}
+
+.guide-image {
+  border-radius: 10px;
+  margin-left: 15px;
+}
